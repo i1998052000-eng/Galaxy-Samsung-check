@@ -1,0 +1,1 @@
+# Galaxy-Samsung-check
